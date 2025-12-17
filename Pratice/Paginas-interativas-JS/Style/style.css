@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Recursive:wght@300..1000&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+body {
+  margin: 50px;
+}
+
+.titulo {
+  color: #272343;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 900;
+  margin: 0;
+}
+
+.destaque {
+  border: solid 2px #ffd803;
+  border-radius: 5px;
+  width: 105px;
+  margin-left: 20px;
+  margin-bottom: 50px;
+}
+
+.tarefas {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 25px;
+  padding: 0px;
+  margin: 0;
+}
+
+.containerBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.containerSearchBar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+#busca {
+  border-radius: 5px;
+  border: solid 1px #272343;
+  height: 35px;
+  width: 320px;
+  padding: 15px;
+  position: relative;
+}
+
+.icon {
+  position: absolute;
+  margin-right: 10px;
+}
+
+.divisor {
+  border: solid 1px #d5d5d5;
+}
+
+#addTask {
+  background-color: #ffd803;
+  padding: 10px;
+  border-width: 0px;
+  border-radius: 10px;
+  width: 15%;
+  filter: drop-shadow(#979797 5px 5px 4px);
+  margin-top: 10px;
+  transition: transform 0.3s ease-out;
+}
+
+#addTask:hover {
+  transform: translateY(-2px);
+}
+
+.textButton {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0;
+}
+
+#taskItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 50%;
+  height: 60px;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 0 25px 0 20px;
+  margin-bottom: 20px;
+}
+
+#containerSpan {
+  display: flex;
+  gap: 15px;
+}
+
+#titleTask {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  color: #272343;
+  margin: 0;
+}
+
+#editTask {
+  outline: none;
+  border: 1px solid;
+  border-radius: 5px;
+  background: transparent;
+  padding: 5px 10px 5px 10px;
+}
+
+#deleteTask {
+  outline: none;
+  border: 1px solid;
+  border-radius: 5px;
+  background: transparent;
+  padding: 5px 10px 5px 10px;
+}
+
+#checkedTask {
+  outline: none;
+  border: 1px solid;
+  border-radius: 5px;
+  background: transparent;
+  padding: 5px 10px 5px 10px;
+}
+
+#editTask:hover {
+  color: white;
+  background: black;
+}
+#checkedTask:hover {
+  background: lightgreen;
+}
+#deleteTask:hover {
+  color: white;
+  background: black;
+}

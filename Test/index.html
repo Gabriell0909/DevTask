@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Testes de componetes</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="js/elementoDinamico.js" defer></script>
+    <script src="js/componentesAgrupados.js" defer></script>
+    <script src="js/index.js" defer></script>
+    <!-- defer servira de forma que o scrip só será carregado após o html -->
+    <!-- garantindo que o script encontre os elementos -->
+    <!-- caso contrario ele executado primeiro e não encontrará nada -->
+  </head>
+  <body>
+    <button id="btn1"></button>
+    <button id="btn2"></button>
+
+    <!-- O metodo closedBy = "any" do dialog, permite que a caixa do dialogo -->
+    <!-- possa ser fechado ao clicar fora do dialog, -->
+    <dialog id="d2" closedBy="any">
+      <h1>Olá</h1>
+    </dialog>
+
+    <dialog id="d2" closedBy="any">
+      <h1>Mundo!</h1>
+      <div class="grupoDialog">
+        <input type="text" placeholder=" ola" />
+        <button>abrir</button>
+      </div>
+    </dialog>
+    <input type="text" name="task" placeholder="crie sua terefa" value="">
+
+    <!-- Havera um elemento criado dinamicamente abaixo -->
+    <div id="div1"></div>
+  </body>
+</html>

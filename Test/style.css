@@ -1,0 +1,63 @@
+.grupoDialog {
+  display: flex;
+  flex-direction: column;
+}
+
+#editTask {
+  outline: none;
+  border: 1px solid;
+  border-radius: 5px;
+  background: transparent;
+  padding: 5px 10px 5px 10px;
+}
+
+#deleteTask {
+  outline: none;
+  border: 1px solid;
+  border-radius: 5px;
+  background: transparent;
+  padding: 5px 10px 5px 10px;
+}
+
+#checkedTask {
+  outline: none;
+  border: 1px solid;
+  border-radius: 5px;
+  background: transparent;
+  padding: 5px 10px 5px 10px;
+}
+
+#editTask:hover {
+  color: white;
+  background: black;
+}
+#checkedTask:hover {
+  background: lightgreen;
+}
+#deleteTask:hover {
+  color: white;
+  background: black;
+}
+
+#taskItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 50%;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 0 25px 0 20px;
+}
+
+#containerSpan {
+  display: flex;
+  gap: 15px;
+}
+
+#titleTask {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 25px;
+  color: #272343;
+}
